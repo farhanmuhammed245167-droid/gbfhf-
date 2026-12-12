@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ml">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NOORSPACE — ഹോളി ഖുർആൻ | Holy Quran in Arabic &amp; Malayalam</title>
+    <meta
+      name="description"
+      content="NOORSPACE — Complete Holy Quran reading website featuring all 114 Surahs with authentic Arabic Uthmani script, Malayalam translations, and audio recitation."
+    />
+    <meta property="og:title" content="NOORSPACE — ഹോളി ഖുർആൻ | Holy Quran in Arabic & Malayalam" />
+    <meta
+      property="og:description"
+      content="വിശുദ്ധ ഖുർആൻ വായിക്കാം, മനസ്സിലാക്കാം. Read all 114 Surahs in Arabic with authentic Malayalam translations and audio recitation."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('hadees_corner_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAFBF9] text-[#11221B] dark:bg-[#06130E] dark:text-[#F1F6F3] antialiased selection:bg-emerald-700 selection:text-white dark:selection:bg-emerald-500 dark:selection:text-[#04100B]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

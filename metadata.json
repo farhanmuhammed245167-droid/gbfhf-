@@ -1,0 +1,8 @@
+{
+  "name": "Hadees Corner",
+  "description": "Hadees Corner — Complete Holy Quran reading platform with authentic Arabic Uthmani script, Malayalam translations, and audio recitation for all 114 Surahs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
